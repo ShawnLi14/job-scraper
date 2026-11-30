@@ -21006,5 +21006,37 @@
     "location": "New York",
     "url": "https://job-boards.greenhouse.io/adyen/jobs/7939712",
     "department": ""
+  },
+  {
+    "_key": "SpaceX||Forward Deployed Engineer||https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002",
+    "firm": "SpaceX",
+    "title": "Forward Deployed Engineer",
+    "location": "San Francisco, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002",
+    "department": ""
+  },
+  {
+    "_key": "SpaceX||Forward Deployed Engineer||https://boards.greenhouse.io/spacex/jobs/8953001002?gh_jid=8953001002",
+    "firm": "SpaceX",
+    "title": "Forward Deployed Engineer",
+    "location": "New York City, NY",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8953001002?gh_jid=8953001002",
+    "department": ""
+  },
+  {
+    "_key": "SpaceX||Forward Deployed Engineer||https://boards.greenhouse.io/spacex/jobs/8953004002?gh_jid=8953004002",
+    "firm": "SpaceX",
+    "title": "Forward Deployed Engineer",
+    "location": "Remote, United States",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8953004002?gh_jid=8953004002",
+    "department": ""
+  },
+  {
+    "_key": "SpaceX||Forward Deployed Engineer - Public Sector||https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002",
+    "firm": "SpaceX",
+    "title": "Forward Deployed Engineer - Public Sector",
+    "location": "San Francisco, CA",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002",
+    "department": ""
   }
 ]
