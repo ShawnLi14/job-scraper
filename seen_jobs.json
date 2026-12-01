@@ -21118,5 +21118,125 @@
     "location": "Kirkland, WA, USA",
     "url": "https://www.google.com/about/careers/applications/jobs/results/103864714479444678",
     "department": ""
+  },
+  {
+    "_key": "Optiver||FutureFocus: Quants 2027||https://www.optiver.com/join-us/jobs/8843445002/?gh_jid=8843445002",
+    "firm": "Optiver",
+    "title": "FutureFocus: Quants 2027",
+    "location": "Chicago, Illinois, United States",
+    "url": "https://www.optiver.com/join-us/jobs/8843445002/?gh_jid=8843445002",
+    "department": ""
+  },
+  {
+    "_key": "Snowflake||Sales Development Intern (Summer 2027, Denver) ||https://jobs.ashbyhq.com/snowflake/cb223c52-94cb-49b4-bb7d-bbf60200c751",
+    "firm": "Snowflake",
+    "title": "Sales Development Intern (Summer 2027, Denver) ",
+    "location": "US-CO-Denver",
+    "url": "https://jobs.ashbyhq.com/snowflake/cb223c52-94cb-49b4-bb7d-bbf60200c751",
+    "department": "Sales Development"
+  },
+  {
+    "_key": "Snowflake||Sales Development Representative Intern (Summer 2027, Atlanta)||https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b",
+    "firm": "Snowflake",
+    "title": "Sales Development Representative Intern (Summer 2027, Atlanta)",
+    "location": "US-GA-Atlanta",
+    "url": "https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b",
+    "department": "Sales Development"
+  },
+  {
+    "_key": "Anduril||2027 Business Systems Engineer Intern - AES||https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
+    "firm": "Anduril",
+    "title": "2027 Business Systems Engineer Intern - AES",
+    "location": "Costa Mesa, California, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
+    "department": ""
+  },
+  {
+    "_key": "Anduril||2027 Division Operations Intern||https://boards.greenhouse.io/andurilindustries/jobs/5312278007?gh_jid=5312278007",
+    "firm": "Anduril",
+    "title": "2027 Division Operations Intern",
+    "location": "Costa Mesa, California, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312278007?gh_jid=5312278007",
+    "department": ""
+  },
+  {
+    "_key": "Anduril||2027 New Grad Optical Engineer||https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007",
+    "firm": "Anduril",
+    "title": "2027 New Grad Optical Engineer",
+    "location": "Waltham, Massachusetts, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007",
+    "department": ""
+  },
+  {
+    "_key": "Anduril||Forward Deployed Engineer, Production Technology||https://boards.greenhouse.io/andurilindustries/jobs/5309459007?gh_jid=5309459007",
+    "firm": "Anduril",
+    "title": "Forward Deployed Engineer, Production Technology",
+    "location": "Raleigh, North Carolina, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309459007?gh_jid=5309459007",
+    "department": ""
+  },
+  {
+    "_key": "Anduril||Forward Deployed Software Engineer, Connected Warfare (Active Clearance)||https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
+    "firm": "Anduril",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "location": "Anchorage, Alaska, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007",
+    "department": ""
+  },
+  {
+    "_key": "Gusto||Software Engineer Internship (Summer 2027)||https://job-boards.greenhouse.io/gusto/jobs/8415853",
+    "firm": "Gusto",
+    "title": "Software Engineer Internship (Summer 2027)",
+    "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
+    "department": ""
+  },
+  {
+    "_key": "Skydio||UX Product Design Intern||https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
+    "firm": "Skydio",
+    "title": "UX Product Design Intern",
+    "location": "San Mateo, California, United States",
+    "url": "https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
+    "department": "Software"
+  },
+  {
+    "_key": "Netic||Software Engineer, Intern||https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1",
+    "firm": "Netic",
+    "title": "Software Engineer, Intern",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1",
+    "department": "University"
+  },
+  {
+    "_key": "Snorkel AI||Research Internship — Human AI Systems||https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+    "firm": "Snorkel AI",
+    "title": "Research Internship — Human AI Systems",
+    "location": "San Francisco, CA (Hybrid)",
+    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+    "department": ""
+  },
+  {
+    "_key": "Snorkel AI||Research Internship — Open Benchmarks Red Team||https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
+    "firm": "Snorkel AI",
+    "title": "Research Internship — Open Benchmarks Red Team",
+    "location": "San Francisco, CA (Hybrid)",
+    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
+    "department": ""
+  },
+  {
+    "_key": "Meta||Forward Deployed Engineer, Enterprise AI||https://www.metacareers.com/jobs/1610270957450121",
+    "firm": "Meta",
+    "title": "Forward Deployed Engineer, Enterprise AI",
+    "location": "Menlo Park, CA",
+    "url": "https://www.metacareers.com/jobs/1610270957450121",
+    "department": "Enterprise Engineering"
+  },
+  {
+    "_key": "Meta||Business Analytics, Intern||https://www.metacareers.com/jobs/1848532899621521",
+    "firm": "Meta",
+    "title": "Business Analytics, Intern",
+    "location": "Sunnyvale, CA",
+    "url": "https://www.metacareers.com/jobs/1848532899621521",
+    "department": "Internship - Engineering, Tech & Design"
   }
 ]
