@@ -21542,5 +21542,37 @@
     "location": "San Francisco, California, United States",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
     "department": ""
+  },
+  {
+    "_key": "Cohere||Member of Technical Staff, Multimodal AI||https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2",
+    "firm": "Cohere",
+    "title": "Member of Technical Staff, Multimodal AI",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2",
+    "department": "Pre-Training"
+  },
+  {
+    "_key": "Perplexity||Member of Technical Staff (Software Engineer, Privacy)||https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44",
+    "firm": "Perplexity",
+    "title": "Member of Technical Staff (Software Engineer, Privacy)",
+    "location": "Remote (United States)",
+    "url": "https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44",
+    "department": "Security"
+  },
+  {
+    "_key": "Genius AI||Customer Support Expert - New Grad||https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee",
+    "firm": "Genius AI",
+    "title": "Customer Support Expert - New Grad",
+    "location": "USA",
+    "url": "https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee",
+    "department": "Customer Experience"
+  },
+  {
+    "_key": "Google||Forward Deployed Engineer III, Applied AI, Google Cloud||https://www.google.com/about/careers/applications/jobs/results/139733274858529478",
+    "firm": "Google",
+    "title": "Forward Deployed Engineer III, Applied AI, Google Cloud",
+    "location": "San Francisco, CA, USA; Atlanta, GA, USA; Austin, TX, USA; Boulder, CO, USA; Chicago, IL, USA; Addison, TX, USA; New York, NY, USA; Irvine, CA, USA; Los Angeles, CA, USA; San Diego, CA, USA; Seattle, WA, USA; Sunnyvale, CA, USA",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/139733274858529478",
+    "department": ""
   }
 ]
