@@ -21646,5 +21646,85 @@
     "location": "Virginia - Mclean",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/job/Virginia---Mclean/Summer-2027-Intern---Field-Marketing--Missionforce_JR369144-1",
     "department": ""
+  },
+  {
+    "_key": "Perplexity||Member of Technical Staff (Software Engineer, Voice Products)||https://jobs.ashbyhq.com/Perplexity/aafb1cde-3545-4c6f-ac57-6a8d462199c3",
+    "firm": "Perplexity",
+    "title": "Member of Technical Staff (Software Engineer, Voice Products)",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/Perplexity/aafb1cde-3545-4c6f-ac57-6a8d462199c3",
+    "department": "AI Products"
+  },
+  {
+    "_key": "SpaceX||New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)||https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002",
+    "firm": "SpaceX",
+    "title": "New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind)",
+    "location": "Bastrop, TX",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002",
+    "department": ""
+  },
+  {
+    "_key": "SpaceX||New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)||https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002",
+    "firm": "SpaceX",
+    "title": "New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)",
+    "location": "Bastrop, TX",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002",
+    "department": ""
+  },
+  {
+    "_key": "Traba||Sales Development Representative - Summer 2027 Graduates ||https://jobs.ashbyhq.com/traba/0bf8de84-5db0-41d7-9e6e-6f319b5ebf62",
+    "firm": "Traba",
+    "title": "Sales Development Representative - Summer 2027 Graduates ",
+    "location": "New York City, NY",
+    "url": "https://jobs.ashbyhq.com/traba/0bf8de84-5db0-41d7-9e6e-6f319b5ebf62",
+    "department": "Sales"
+  },
+  {
+    "_key": "Pinterest||Software Engineer Intern, AI Enablement (USA)||https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+    "firm": "Pinterest",
+    "title": "Software Engineer Intern, AI Enablement (USA)",
+    "location": "San Francisco, CA, US; Seattle, WA, US",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+    "department": ""
+  },
+  {
+    "_key": "Duolingo||Creative Technology, Thrive Intern||https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
+    "firm": "Duolingo",
+    "title": "Creative Technology, Thrive Intern",
+    "location": "Pittsburgh, PA",
+    "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
+    "department": ""
+  },
+  {
+    "_key": "Duolingo||Motion Designer Thrive Intern||https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002",
+    "firm": "Duolingo",
+    "title": "Motion Designer Thrive Intern",
+    "location": "Detroit, MI",
+    "url": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002",
+    "department": ""
+  },
+  {
+    "_key": "Duolingo||Technical Animator, Thrive Intern||https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
+    "firm": "Duolingo",
+    "title": "Technical Animator, Thrive Intern",
+    "location": "Pittsburgh, PA",
+    "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
+    "department": ""
+  },
+  {
+    "_key": "Meta||Strategic Sourcing Manager, Intern||https://www.metacareers.com/jobs/1699320848212537",
+    "firm": "Meta",
+    "title": "Strategic Sourcing Manager, Intern",
+    "location": "Menlo Park, CA",
+    "url": "https://www.metacareers.com/jobs/1699320848212537",
+    "department": "AR/VR, Internship - Engineering, Tech & Design"
+  },
+  {
+    "_key": "Meta||Embodied AI Intern, Advanced Manufacturing (Reality Labs)||https://www.metacareers.com/jobs/1788979895518004",
+    "firm": "Meta",
+    "title": "Embodied AI Intern, Advanced Manufacturing (Reality Labs)",
+    "location": "Seattle, WA",
+    "url": "https://www.metacareers.com/jobs/1788979895518004",
+    "department": "University Grad - Engineering, Tech & Design"
   }
 ]
