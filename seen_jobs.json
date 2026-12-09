@@ -21846,5 +21846,93 @@
     "location": "Southfield, MI",
     "url": "https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007",
     "department": ""
+  },
+  {
+    "_key": "Waymo||2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation||https://careers.withwaymo.com/jobs?gh_jid=8465430",
+    "firm": "Waymo",
+    "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+    "location": "Mountain View, California, United States",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+    "department": ""
+  },
+  {
+    "_key": "Magic||Member of Technical Staff, Inference & RL Systems||https://jobs.ashbyhq.com/longrun/427ffdee-d4d1-4a39-a730-4a96435daa67",
+    "firm": "Magic",
+    "title": "Member of Technical Staff, Inference & RL Systems",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/longrun/427ffdee-d4d1-4a39-a730-4a96435daa67",
+    "department": "ML"
+  },
+  {
+    "_key": "Magic||Member of Technical Staff, Evals||https://jobs.ashbyhq.com/longrun/49e62c0f-ee70-4c6d-95dc-1ac4132ca5cf",
+    "firm": "Magic",
+    "title": "Member of Technical Staff, Evals",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/longrun/49e62c0f-ee70-4c6d-95dc-1ac4132ca5cf",
+    "department": "Evals Infrastructure"
+  },
+  {
+    "_key": "Magic||Member of Technical Staff, Alignment Research||https://jobs.ashbyhq.com/longrun/78e47e85-bf0d-4515-9607-6915e1ddb104",
+    "firm": "Magic",
+    "title": "Member of Technical Staff, Alignment Research",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/longrun/78e47e85-bf0d-4515-9607-6915e1ddb104",
+    "department": "Alignment"
+  },
+  {
+    "_key": "Cerebras||Electrical Engineer New Grad||https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676",
+    "firm": "Cerebras",
+    "title": "Electrical Engineer New Grad",
+    "location": "Sunnyvale, CA",
+    "url": "https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676",
+    "department": "University Departments"
+  },
+  {
+    "_key": "Cerebras||Power Validation Engineer New Grad||https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490",
+    "firm": "Cerebras",
+    "title": "Power Validation Engineer New Grad",
+    "location": "Sunnyvale, CA",
+    "url": "https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490",
+    "department": "University Departments"
+  },
+  {
+    "_key": "Cerebras||System Engineer Intern||https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b",
+    "firm": "Cerebras",
+    "title": "System Engineer Intern",
+    "location": "Sunnyvale, CA",
+    "url": "https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b",
+    "department": "University Departments"
+  },
+  {
+    "_key": "Cerebras||SI/PI Intern||https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75",
+    "firm": "Cerebras",
+    "title": "SI/PI Intern",
+    "location": "Sunnyvale, CA",
+    "url": "https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75",
+    "department": "University Departments"
+  },
+  {
+    "_key": "Lucid Motors||Intern, IT Salesforce Engineering, Summer 2027||https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007",
+    "firm": "Lucid Motors",
+    "title": "Intern, IT Salesforce Engineering, Summer 2027",
+    "location": "Newark, CA",
+    "url": "https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007",
+    "department": ""
+  },
+  {
+    "_key": "Lucid Motors||Intern, Supply Chain - Summer 2027 ||https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+    "firm": "Lucid Motors",
+    "title": "Intern, Supply Chain - Summer 2027 ",
+    "location": "Phoenix, AZ",
+    "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+    "department": ""
+  },
+  {
+    "_key": "Lucid Motors||Intern, Supply Chain - Summer 2027 ||https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
+    "firm": "Lucid Motors",
+    "title": "Intern, Supply Chain - Summer 2027 ",
+    "location": "Newark, CA",
+    "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
+    "department": ""
   }
 ]
