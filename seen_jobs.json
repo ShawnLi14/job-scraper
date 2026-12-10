@@ -21934,5 +21934,45 @@
     "location": "Newark, CA",
     "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
     "department": ""
+  },
+  {
+    "_key": "Zoox||Process Improvement Intern [Summer 2027]||https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
+    "firm": "Zoox",
+    "title": "Process Improvement Intern [Summer 2027]",
+    "location": "Foster City, CA",
+    "url": "https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
+    "department": "Fleet Operations"
+  },
+  {
+    "_key": "Riot Games||Illustration Art Intern, Teamfight Tactics - Summer 2027||https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873",
+    "firm": "Riot Games",
+    "title": "Illustration Art Intern, Teamfight Tactics - Summer 2027",
+    "location": "Los Angeles, USA",
+    "url": "https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873",
+    "department": ""
+  },
+  {
+    "_key": "Parallel Web Systems||Member of Technical Staff, Product Engineer||https://jobs.ashbyhq.com/parallel/fa55e4f5-e580-4530-89eb-914f16f8f9f9",
+    "firm": "Parallel Web Systems",
+    "title": "Member of Technical Staff, Product Engineer",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/parallel/fa55e4f5-e580-4530-89eb-914f16f8f9f9",
+    "department": "Engineering"
+  },
+  {
+    "_key": "Parallel Web Systems||Early Career Software Engineer, Product Engineering||https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c",
+    "firm": "Parallel Web Systems",
+    "title": "Early Career Software Engineer, Product Engineering",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c",
+    "department": "Engineering"
+  },
+  {
+    "_key": "Salesforce||Data Scientist - MTS||https://salesforce.wd12.myworkdayjobs.com/en-US/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953",
+    "firm": "Salesforce",
+    "title": "Data Scientist - MTS",
+    "location": "Washington - Bellevue",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953",
+    "department": ""
   }
 ]
