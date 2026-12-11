@@ -21974,5 +21974,71 @@
     "location": "Washington - Bellevue",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953",
     "department": ""
+  },
+  {
+    "_key": "Celonis||Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern||https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+    "firm": "Celonis",
+    "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
+    "location": "New York, US, New York",
+    "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+    "department": ""
+  },
+  {
+    "_key": "Netic||Software Engineer, Product (New Grad)||https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf",
+    "firm": "Netic",
+    "title": "Software Engineer, Product (New Grad)",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf",
+    "department": "University"
+  },
+  {
+    "_key": "Netic||Forward Deployed Engineer (New Grad)||https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717",
+    "firm": "Netic",
+    "title": "Forward Deployed Engineer (New Grad)",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717",
+    "department": "University"
+  },
+  {
+    "_key": "Lucid Motors||Intern, ADAS Product Benchmarking & Analytics, Summer 2027||https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+    "firm": "Lucid Motors",
+    "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
+    "location": "Newark, CA",
+    "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+    "department": ""
+  },
+  {
+    "_key": "Salesforce||Summer 2027 Intern - Demand & Delivery||https://salesforce.wd12.myworkdayjobs.com/en-US/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170-1",
+    "firm": "Salesforce",
+    "title": "Summer 2027 Intern - Demand & Delivery",
+    "location": "Indiana - Indianapolis",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170-1",
+    "department": ""
+  },
+  {
+    "_key": "Salesforce||Summer 2027 Intern - Q2C Innovation||https://salesforce.wd12.myworkdayjobs.com/en-US/job/Indiana---Indianapolis/Summer-2027-Intern---Q2C-Innovation_JR366377-1",
+    "firm": "Salesforce",
+    "title": "Summer 2027 Intern - Q2C Innovation",
+    "location": "Indiana - Indianapolis",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/job/Indiana---Indianapolis/Summer-2027-Intern---Q2C-Innovation_JR366377-1",
+    "department": ""
+  },
+  {
+    "_key": "Google||Forward Deployed Engineer III, Data Cloud, Google Cloud||https://www.google.com/about/careers/applications/jobs/results/140180561342669510",
+    "firm": "Google",
+    "title": "Forward Deployed Engineer III, Data Cloud, Google Cloud",
+    "location": "San Francisco, CA, USA; Chicago, IL, USA; Kirkland, WA, USA; Seattle, WA, USA; Sunnyvale, CA, USA",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/140180561342669510",
+    "department": ""
+  },
+  {
+    "_key": "SIG (Susquehanna)||Associate Linux/Windows Engineer - New Grad||https://careers.sig.com/jobs/15677?lang=en-us",
+    "firm": "SIG (Susquehanna)",
+    "title": "Associate Linux/Windows Engineer - New Grad",
+    "location": "Bala Cynwyd (Greater Philadelphia), Pennsylvania",
+    "url": "https://careers.sig.com/jobs/15677?lang=en-us",
+    "department": [
+      " New Graduates + Masters"
+    ]
   }
 ]
