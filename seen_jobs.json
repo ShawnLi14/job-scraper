@@ -22040,5 +22040,21 @@
     "department": [
       " New Graduates + Masters"
     ]
+  },
+  {
+    "_key": "Cohere||Forward Deployed Engineer, Agentic Platform||https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+    "firm": "Cohere",
+    "title": "Forward Deployed Engineer, Agentic Platform",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+    "department": "Engineering"
+  },
+  {
+    "_key": "Reflection AI||MTS - Shared Services, Security||https://jobs.ashbyhq.com/reflectionai/e3895d12-7afd-4a9e-b568-61be03729838",
+    "firm": "Reflection AI",
+    "title": "MTS - Shared Services, Security",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.ashbyhq.com/reflectionai/e3895d12-7afd-4a9e-b568-61be03729838",
+    "department": "Foundations"
   }
 ]
