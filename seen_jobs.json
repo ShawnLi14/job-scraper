@@ -22104,5 +22104,13 @@
     "location": "San Francisco",
     "url": "https://jobs.ashbyhq.com/longrun/45d25f90-3be6-417d-810f-0d95f7704961",
     "department": "Engineering"
+  },
+  {
+    "_key": "Perplexity||Member of Technical Staff (Application Security Engineer)||https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee",
+    "firm": "Perplexity",
+    "title": "Member of Technical Staff (Application Security Engineer)",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee",
+    "department": "Security"
   }
 ]
