@@ -22224,5 +22224,93 @@
     "location": "New York - New York",
     "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
     "department": ""
+  },
+  {
+    "_key": "Anduril||2027 Program Manager Intern||https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007",
+    "firm": "Anduril",
+    "title": "2027 Program Manager Intern",
+    "location": "Honolulu, Hawaii, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007",
+    "department": ""
+  },
+  {
+    "_key": "Oscar Health||Technical Product Manager Intern||https://oscarhealth.com/careers/jobs?gh_jid=8484122",
+    "firm": "Oscar Health",
+    "title": "Technical Product Manager Intern",
+    "location": "New York, New York, United States",
+    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484122",
+    "department": ""
+  },
+  {
+    "_key": "Rubrik||Legal AI Extern, Winter 2027||https://www.rubrik.com/company/careers/departments/job.8473767?gh_jid=8473767",
+    "firm": "Rubrik",
+    "title": "Legal AI Extern, Winter 2027",
+    "location": "Palo Alto, CA",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8473767?gh_jid=8473767",
+    "department": ""
+  },
+  {
+    "_key": "Roblox||[2027] Engine Software Engineer, Early Career||https://careers.roblox.com/jobs/8435831?gh_jid=8435831",
+    "firm": "Roblox",
+    "title": "[2027] Engine Software Engineer, Early Career",
+    "location": "San Mateo, CA, United States",
+    "url": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831",
+    "department": ""
+  },
+  {
+    "_key": "Roblox||[2027] Frontend Software Engineer, Early Career||https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
+    "firm": "Roblox",
+    "title": "[2027] Frontend Software Engineer, Early Career",
+    "location": "San Mateo, CA, United States",
+    "url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
+    "department": ""
+  },
+  {
+    "_key": "Roblox||[2027] Machine Learning Engineer, Early Career||https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+    "firm": "Roblox",
+    "title": "[2027] Machine Learning Engineer, Early Career",
+    "location": "San Mateo, CA, United States",
+    "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+    "department": ""
+  },
+  {
+    "_key": "Roblox||[2027] Security Software Engineer, Early Career||https://careers.roblox.com/jobs/8431693?gh_jid=8431693",
+    "firm": "Roblox",
+    "title": "[2027] Security Software Engineer, Early Career",
+    "location": "San Mateo, CA, United States",
+    "url": "https://careers.roblox.com/jobs/8431693?gh_jid=8431693",
+    "department": ""
+  },
+  {
+    "_key": "Parallel Web Systems||Member of Technical Staff, Product Engineering||https://jobs.ashbyhq.com/parallel/fa55e4f5-e580-4530-89eb-914f16f8f9f9",
+    "firm": "Parallel Web Systems",
+    "title": "Member of Technical Staff, Product Engineering",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/parallel/fa55e4f5-e580-4530-89eb-914f16f8f9f9",
+    "department": "Engineering"
+  },
+  {
+    "_key": "Google||Forward Deployed Engineer Manager, Applied AI, Google Cloud||https://www.google.com/about/careers/applications/jobs/results/141247654557295302",
+    "firm": "Google",
+    "title": "Forward Deployed Engineer Manager, Applied AI, Google Cloud",
+    "location": "Sunnyvale, CA, USA; Atlanta, GA, USA; Austin, TX, USA; Boulder, CO, USA; Chicago, IL, USA; Addison, TX, USA; Houston, TX, USA; New York, NY, USA; Pittsburgh, PA, USA; San Francisco, CA, USA",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/141247654557295302",
+    "department": ""
+  },
+  {
+    "_key": "Meta||Optical Engineering Intern — Display Systems Engineering, Reality Labs||https://www.metacareers.com/jobs/1468763265366666",
+    "firm": "Meta",
+    "title": "Optical Engineering Intern — Display Systems Engineering, Reality Labs",
+    "location": "Redmond, WA",
+    "url": "https://www.metacareers.com/jobs/1468763265366666",
+    "department": "Internship - Engineering, Tech & Design"
+  },
+  {
+    "_key": "Meta||Research Science Intern - Optimization and ML||https://www.metacareers.com/jobs/1209043004893414",
+    "firm": "Meta",
+    "title": "Research Science Intern - Optimization and ML",
+    "location": "Redmond, WA",
+    "url": "https://www.metacareers.com/jobs/1209043004893414",
+    "department": "Facebook Reality Labs, Internship - PhD, Research"
   }
 ]
