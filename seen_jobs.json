@@ -22578,5 +22578,61 @@
     "location": "Bellevue",
     "url": "https://jobs.ashbyhq.com/uipath/a6357dff-ac0e-4150-a939-050ec6bb5b81",
     "department": "Engineering"
+  },
+  {
+    "_key": "Schonfeld||2027 Equity Middle Office Operations Intern||https://job-boards.greenhouse.io/schonfeld/jobs/8498226",
+    "firm": "Schonfeld",
+    "title": "2027 Equity Middle Office Operations Intern",
+    "location": "Greenwich, Connecticut, United States",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498226",
+    "department": ""
+  },
+  {
+    "_key": "Schonfeld||2027 Quantitative Research Intern||https://job-boards.greenhouse.io/schonfeld/jobs/8498386",
+    "firm": "Schonfeld",
+    "title": "2027 Quantitative Research Intern",
+    "location": "Greenwich, Connecticut, United States",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498386",
+    "department": ""
+  },
+  {
+    "_key": "Schonfeld||2027 Software Engineering Intern||https://job-boards.greenhouse.io/schonfeld/jobs/8498389",
+    "firm": "Schonfeld",
+    "title": "2027 Software Engineering Intern",
+    "location": "Greenwich, Connecticut, United States",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498389",
+    "department": ""
+  },
+  {
+    "_key": "Databricks||Sr. Forward Deployed Engineer (Industries)||https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002",
+    "firm": "Databricks",
+    "title": "Sr. Forward Deployed Engineer (Industries)",
+    "location": "United States",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002",
+    "department": ""
+  },
+  {
+    "_key": "Notion||Software Engineering Intern, Full Stack (Summer 2027)||https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
+    "firm": "Notion",
+    "title": "Software Engineering Intern, Full Stack (Summer 2027)",
+    "location": "San Francisco, California",
+    "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
+    "department": "Early Career"
+  },
+  {
+    "_key": "Mercor||Member of Technical Staff, Fraud Engineering||https://jobs.ashbyhq.com/mercor/da3f6d36-022d-4b64-a2cc-bbf1a424cc70",
+    "firm": "Mercor",
+    "title": "Member of Technical Staff, Fraud Engineering",
+    "location": "New York City",
+    "url": "https://jobs.ashbyhq.com/mercor/da3f6d36-022d-4b64-a2cc-bbf1a424cc70",
+    "department": "Security"
+  },
+  {
+    "_key": "Reflection AI||Member of Technical Staff - Pre-Training Evals Infra (Inference)||https://jobs.ashbyhq.com/reflectionai/9d237af4-40fe-42e5-a43f-bb221ad2a7b5",
+    "firm": "Reflection AI",
+    "title": "Member of Technical Staff - Pre-Training Evals Infra (Inference)",
+    "location": "New York, NY",
+    "url": "https://jobs.ashbyhq.com/reflectionai/9d237af4-40fe-42e5-a43f-bb221ad2a7b5",
+    "department": "Evals"
   }
 ]
