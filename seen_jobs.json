@@ -22546,5 +22546,37 @@
     "location": "Remote or Hybrid (Palo Alto, New York)",
     "url": "https://www.rubrik.com/company/careers/departments/job.8473767?gh_jid=8473767",
     "department": ""
+  },
+  {
+    "_key": "Stripe||Finance & Strategy Analyst Rotational Program||https://stripe.com/jobs/search?gh_jid=8325189",
+    "firm": "Stripe",
+    "title": "Finance & Strategy Analyst Rotational Program",
+    "location": "San Francisco",
+    "url": "https://stripe.com/jobs/search?gh_jid=8325189",
+    "department": ""
+  },
+  {
+    "_key": "Stripe||Finance & Strategy Intern||https://stripe.com/jobs/search?gh_jid=8496305",
+    "firm": "Stripe",
+    "title": "Finance & Strategy Intern",
+    "location": "San Francisco, New York",
+    "url": "https://stripe.com/jobs/search?gh_jid=8496305",
+    "department": ""
+  },
+  {
+    "_key": "Mercor||Member of Technical Staff, Fraud Engineering||https://jobs.ashbyhq.com/mercor/4d817fa9-8860-4063-9da7-f484569ed1dc",
+    "firm": "Mercor",
+    "title": "Member of Technical Staff, Fraud Engineering",
+    "location": "San Francisco or NYC",
+    "url": "https://jobs.ashbyhq.com/mercor/4d817fa9-8860-4063-9da7-f484569ed1dc",
+    "department": "Security"
+  },
+  {
+    "_key": "UiPath||Principal Forward Deployed Engineer||https://jobs.ashbyhq.com/uipath/a6357dff-ac0e-4150-a939-050ec6bb5b81",
+    "firm": "UiPath",
+    "title": "Principal Forward Deployed Engineer",
+    "location": "Bellevue",
+    "url": "https://jobs.ashbyhq.com/uipath/a6357dff-ac0e-4150-a939-050ec6bb5b81",
+    "department": "Engineering"
   }
 ]
