@@ -22466,5 +22466,61 @@
     "department": [
       " Interns"
     ]
+  },
+  {
+    "_key": "Databricks||Sr. Forward Deployed Engineer (Financial Services)||https://databricks.com/company/careers/open-positions/job?gh_jid=8979821002",
+    "firm": "Databricks",
+    "title": "Sr. Forward Deployed Engineer (Financial Services)",
+    "location": "New York City, New York",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979821002",
+    "department": ""
+  },
+  {
+    "_key": "Anduril||2027 Software Engineer Intern - Connected Warfare||https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
+    "firm": "Anduril",
+    "title": "2027 Software Engineer Intern - Connected Warfare",
+    "location": "Washington, District of Columbia, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
+    "department": ""
+  },
+  {
+    "_key": "Figure AI||Developer Productivity Intern [Summer 2027]||https://job-boards.greenhouse.io/figureai/jobs/4736955006",
+    "firm": "Figure AI",
+    "title": "Developer Productivity Intern [Summer 2027]",
+    "location": "San Jose, CA",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736955006",
+    "department": ""
+  },
+  {
+    "_key": "Figure AI||Embedded Software Engineering Intern [Summer 2027]||https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+    "firm": "Figure AI",
+    "title": "Embedded Software Engineering Intern [Summer 2027]",
+    "location": "San Jose, CA",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+    "department": ""
+  },
+  {
+    "_key": "Figure AI||Middleware Intern [Summer 2027]||https://job-boards.greenhouse.io/figureai/jobs/4736967006",
+    "firm": "Figure AI",
+    "title": "Middleware Intern [Summer 2027]",
+    "location": "San Jose, CA",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006",
+    "department": ""
+  },
+  {
+    "_key": "Figure AI||Test Automation Intern [Summer 2027]||https://job-boards.greenhouse.io/figureai/jobs/4736958006",
+    "firm": "Figure AI",
+    "title": "Test Automation Intern [Summer 2027]",
+    "location": "San Jose, CA",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736958006",
+    "department": ""
+  },
+  {
+    "_key": "Meta||ASIC Engineer, Performance Architecture and Modeling (University Grad)||https://www.metacareers.com/jobs/1182958034123806",
+    "firm": "Meta",
+    "title": "ASIC Engineer, Performance Architecture and Modeling (University Grad)",
+    "location": "Sunnyvale, CA",
+    "url": "https://www.metacareers.com/jobs/1182958034123806",
+    "department": "Infrastructure"
   }
 ]
