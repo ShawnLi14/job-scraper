@@ -22634,5 +22634,21 @@
     "location": "New York, NY",
     "url": "https://jobs.ashbyhq.com/reflectionai/9d237af4-40fe-42e5-a43f-bb221ad2a7b5",
     "department": "Evals"
+  },
+  {
+    "_key": "Palantir||Software Engineer, New Grad - Privacy & Civil Liberties Engineering||https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90",
+    "firm": "Palantir",
+    "title": "Software Engineer, New Grad - Privacy & Civil Liberties Engineering",
+    "location": "New York, NY",
+    "url": "https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90",
+    "department": "Engineering"
+  },
+  {
+    "_key": "Roblox||[2027] Analytics Data Product Intern||https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+    "firm": "Roblox",
+    "title": "[2027] Analytics Data Product Intern",
+    "location": "San Mateo, CA, United States",
+    "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+    "department": ""
   }
 ]
