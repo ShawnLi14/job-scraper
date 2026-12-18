@@ -22658,5 +22658,109 @@
     "location": "New York City",
     "url": "https://job-boards.greenhouse.io/braze/jobs/8494675",
     "department": ""
+  },
+  {
+    "_key": "Virtu Financial||Internship – Site Reliability Engineer||https://job-boards.greenhouse.io/virtu/jobs/6440066002",
+    "firm": "Virtu Financial",
+    "title": "Internship – Site Reliability Engineer",
+    "location": "New York",
+    "url": "https://job-boards.greenhouse.io/virtu/jobs/6440066002",
+    "department": ""
+  },
+  {
+    "_key": "Anthropic||Associate Applied AI, Rotational Program||https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+    "firm": "Anthropic",
+    "title": "Associate Applied AI, Rotational Program",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+    "department": ""
+  },
+  {
+    "_key": "Palantir||Software Engineer, Internship - Privacy & Civil Liberties Engineering||https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b",
+    "firm": "Palantir",
+    "title": "Software Engineer, Internship - Privacy & Civil Liberties Engineering",
+    "location": "New York, NY",
+    "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b",
+    "department": "Engineering"
+  },
+  {
+    "_key": "Perplexity||Member of Technical Staff (Detection & Response Engineer)||https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938",
+    "firm": "Perplexity",
+    "title": "Member of Technical Staff (Detection & Response Engineer)",
+    "location": "Remote (United States)",
+    "url": "https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938",
+    "department": "Security"
+  },
+  {
+    "_key": "Cerebras||Kernel Engineer||https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e",
+    "firm": "Cerebras",
+    "title": "Kernel Engineer",
+    "location": "Sunnyvale, CA",
+    "url": "https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e",
+    "department": "New Grads"
+  },
+  {
+    "_key": "Rubrik||Product Management Operations Intern (MBA), Summer 2027||https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451",
+    "firm": "Rubrik",
+    "title": "Product Management Operations Intern (MBA), Summer 2027",
+    "location": "Palo Alto, CA",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451",
+    "department": ""
+  },
+  {
+    "_key": "Rubrik||Product Management Strategy Intern (MBA), Summer 2027||https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434",
+    "firm": "Rubrik",
+    "title": "Product Management Strategy Intern (MBA), Summer 2027",
+    "location": "Palo Alto, CA",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434",
+    "department": ""
+  },
+  {
+    "_key": "Rubrik||Sales Development Representative Internship, Summer 2027||https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407",
+    "firm": "Rubrik",
+    "title": "Sales Development Representative Internship, Summer 2027",
+    "location": "Austin, TX",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407",
+    "department": ""
+  },
+  {
+    "_key": "Rubrik||Software Engineering Intern, Summer 2027||https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
+    "firm": "Rubrik",
+    "title": "Software Engineering Intern, Summer 2027",
+    "location": "Palo Alto, CA",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
+    "department": ""
+  },
+  {
+    "_key": "Verkada||Product Design Mechanical Engineer (Summer Co-op)||https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+    "firm": "Verkada",
+    "title": "Product Design Mechanical Engineer (Summer Co-op)",
+    "location": "San Mateo, CA United States",
+    "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+    "department": ""
+  },
+  {
+    "_key": "Lucid Motors||AME Intern - Powertrain||https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007",
+    "firm": "Lucid Motors",
+    "title": "AME Intern - Powertrain",
+    "location": "Phoenix, AZ",
+    "url": "https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007",
+    "department": ""
+  },
+  {
+    "_key": "Lucid Motors||AME Intern - Tech Developmnent||https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007",
+    "firm": "Lucid Motors",
+    "title": "AME Intern - Tech Developmnent",
+    "location": "Phoenix, AZ",
+    "url": "https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007",
+    "department": ""
+  },
+  {
+    "_key": "Lucid Motors||AME Intern - Vehicle ExT ||https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007",
+    "firm": "Lucid Motors",
+    "title": "AME Intern - Vehicle ExT ",
+    "location": "Phoenix, AZ",
+    "url": "https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007",
+    "department": ""
   }
 ]
