@@ -22802,5 +22802,29 @@
     "location": "Redmond, WA",
     "url": "https://www.metacareers.com/jobs/1086502401129423",
     "department": "Facebook Reality Labs, Internship - PhD, Research"
+  },
+  {
+    "_key": "Airbnb||Legal Intern, Policy||https://careers.airbnb.com/positions/8501658?gh_jid=8501658",
+    "firm": "Airbnb",
+    "title": "Legal Intern, Policy",
+    "location": "United States",
+    "url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658",
+    "department": ""
+  },
+  {
+    "_key": "Verkada||Hardware Engineer (Summer Co-Op 2027)||https://job-boards.greenhouse.io/verkada/jobs/5331186007",
+    "firm": "Verkada",
+    "title": "Hardware Engineer (Summer Co-Op 2027)",
+    "location": "San Mateo, CA United States",
+    "url": "https://job-boards.greenhouse.io/verkada/jobs/5331186007",
+    "department": ""
+  },
+  {
+    "_key": "Lucid Motors||AME Intern - Logistics Engineering||https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007",
+    "firm": "Lucid Motors",
+    "title": "AME Intern - Logistics Engineering",
+    "location": "Phoenix, AZ",
+    "url": "https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007",
+    "department": ""
   }
 ]
