@@ -22786,5 +22786,21 @@
     "location": "New York City",
     "url": "https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229",
     "department": "Core Engineering"
+  },
+  {
+    "_key": "Oscar Health||Product Design Intern||https://oscarhealth.com/careers/jobs?gh_jid=8484120",
+    "firm": "Oscar Health",
+    "title": "Product Design Intern",
+    "location": "New York, New York, United States",
+    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484120",
+    "department": ""
+  },
+  {
+    "_key": "Meta||Research Scientist Intern, Soft Materials||https://www.metacareers.com/jobs/1086502401129423",
+    "firm": "Meta",
+    "title": "Research Scientist Intern, Soft Materials",
+    "location": "Redmond, WA",
+    "url": "https://www.metacareers.com/jobs/1086502401129423",
+    "department": "Facebook Reality Labs, Internship - PhD, Research"
   }
 ]
