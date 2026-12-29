@@ -22938,5 +22938,37 @@
     "location": "San Francisco",
     "url": "https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4",
     "department": "AI Research & Systems"
+  },
+  {
+    "_key": "Engineers Gate||Quantitative Researcher Intern||https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+    "firm": "Engineers Gate",
+    "title": "Quantitative Researcher Intern",
+    "location": "New York",
+    "url": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+    "department": ""
+  },
+  {
+    "_key": "Intercom||Principal Forward Deployed Engineer||https://job-boards.greenhouse.io/intercom/jobs/8518037",
+    "firm": "Intercom",
+    "title": "Principal Forward Deployed Engineer",
+    "location": "Chicago, Illinois",
+    "url": "https://job-boards.greenhouse.io/intercom/jobs/8518037",
+    "department": ""
+  },
+  {
+    "_key": "Intercom||Principal Forward Deployed Engineer||https://job-boards.greenhouse.io/intercom/jobs/8518028",
+    "firm": "Intercom",
+    "title": "Principal Forward Deployed Engineer",
+    "location": "San Francisco, California",
+    "url": "https://job-boards.greenhouse.io/intercom/jobs/8518028",
+    "department": ""
+  },
+  {
+    "_key": "Intercom||Principal Forward Deployed Engineer||https://job-boards.greenhouse.io/intercom/jobs/8518042",
+    "firm": "Intercom",
+    "title": "Principal Forward Deployed Engineer",
+    "location": "New York, New York",
+    "url": "https://job-boards.greenhouse.io/intercom/jobs/8518042",
+    "department": ""
   }
 ]
