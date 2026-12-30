@@ -22986,5 +22986,21 @@
     "location": "New York, New York, United States",
     "url": "https://oscarhealth.com/careers/jobs?gh_jid=8521556",
     "department": ""
+  },
+  {
+    "_key": "Databricks||AI FDE (Forward Deployed Engineer) - New Grad (2027)||https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+    "firm": "Databricks",
+    "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
+    "location": "New York City, New York; San Francisco, California",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+    "department": ""
+  },
+  {
+    "_key": "Skydio||Embedded Software Engineer Intern - Fall 2027||https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+    "firm": "Skydio",
+    "title": "Embedded Software Engineer Intern - Fall 2027",
+    "location": "San Mateo, California, United States",
+    "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+    "department": "Software"
   }
 ]
